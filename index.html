@@ -7,55 +7,71 @@
     <title>Araya alimentos</title>
 </head>
 <body>
-    <header>
-        <div class="imagen_primera">
-            <img src='imagenes/Captura de pantalla 2026-07-07 185233.png' alt="Logo Araya Alimentos">
-        </div>
-        <div class="categorias">
-            <ul>
-                <li><a href="#">ALIMENTO</a></li>
-                <li><a href="#">ACCESORIOS</a></li>
-                <li><a href="#">UBICACION</a></li>
-                <li><a href="#">CONTACTO</a></li>
-                <li><a href="#">SOBRE NOSOTROS</a></li>
-                <li><a href="#">REPTILES Y ANFIBIOS</a></li>
-                <li><a href="#">OTROS</a></li>
-        </ul>
-        </div>
+    <header class="encabezado">
+        <a class="marca" href="#inicio" aria-label="Ir al inicio">
+            <img src="imagenes/Captura de pantalla 2026-07-07 185233.png" alt="Logo Araya Alimentos">
+        </a>
+        <nav class="categorias" aria-label="Navegación principal">
+            <a href="#productos">Alimentos</a>
+            <a href="#categorias">Accesorios</a>
+            <a href="#ubicacion">Ubicación</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#nosotros">Nosotros</a>
+        </nav>
+        <a class="boton boton-pequeno" href="#contacto">Consultar <span aria-hidden="true">↗</span></a>
     </header>
-    <section class="seccion_mas_vendida">
-        <h2 class="titulo_mas_vendido">LO MAS VENDIDO</h2>
-        <span class="flecha">❮</span>
-        <div class="carrusel"> 
-            <div class="p1">
-                <img src="imagenes/criador.webp" alt="Alimento x15KG Criadores">
-                <button>Consultar</button>
+
+    <main id="inicio">
+        <section class="hero" id="nosotros">
+            <div class="hero-contenido">
+                <p class="etiqueta">Alimento y cariño para cada compañero</p>
+                <h1>Todo lo que necesitan, <em>cerca de vos.</em></h1>
+                <p class="hero-texto">Encontrá alimentos seleccionados para perros y gatos, con la atención cercana que tus mascotas merecen.</p>
+                <a class="boton" href="#productos">Ver productos <span aria-hidden="true">↓</span></a>
             </div>
-            <div class="p2"> 
-                <img src="imagenes/pedig.webp" alt="Alimento en sobre Pedigree">
-                <button>Consultar</button>
+            <div class="hero-sello"><span>Desde<br><strong>Araya</strong><br>para ellos</span></div>
+        </section>
+
+        <section class="productos" id="productos">
+            <div class="seccion-cabecera">
+                <div>
+                    <p class="etiqueta">Elegidos por nuestros clientes</p>
+                    <h2>Lo más vendido</h2>
+                </div>
+                <a class="enlace-flecha" href="#contacto">Consultar disponibilidad <span aria-hidden="true">→</span></a>
             </div>
-            <div class="p3"> 
-                <img src="imagenes/voraz.webp" alt="Alimento x15KG Voraz">
-                <button>Consultar</button>
+            <div class="carrusel">
+                <article class="producto">
+                    <div class="producto-imagen"><span class="insignia">Favorito</span><img src="imagenes/criador.webp" alt="Alimento Criadores para perros"></div>
+                    <div class="producto-info"><p>Alimento para perros</p><h3>Criadores Maintenance</h3><a href="#contacto">Consultar <span aria-hidden="true">↗</span></a></div>
+                </article>
+                <article class="producto">
+                    <div class="producto-imagen"><span class="insignia amarillo">Nuevo</span><img src="imagenes/pedig.webp" alt="Alimento Pedigree para perros"></div>
+                    <div class="producto-info"><p>Alimento húmedo</p><h3>Pedigree Choice Cuts</h3><a href="#contacto">Consultar <span aria-hidden="true">↗</span></a></div>
+                </article>
+                <article class="producto">
+                    <div class="producto-imagen"><span class="insignia verde">Calidad</span><img src="imagenes/voraz.webp" alt="Alimento Voraz para perros adultos"></div>
+                    <div class="producto-info"><p>Alimento para perros</p><h3>Voraz Mix Adultos</h3><a href="#contacto">Consultar <span aria-hidden="true">↗</span></a></div>
+                </article>
             </div>
-        </div> 
-        <span class="flecha">❯</span>
-    </section>
-    <div class="carrusel2">
-        <div class="group">
-            <div class="elemento"></div>
-            <div class="elemento"></div>
-            <div class="elemento"></div>
-            <div class="elemento"></div>
-            <div class="elemento"></div>
-            <div class="elemento"></div>
-            <div class="elemento"></div>
-            <div class="elemento"></div>
-            <div class="elemento"></div>
-            <div class="elemento"></div>
-        </div>
-    </div>
+        </section>
+
+        <section class="categorias-seccion" id="categorias">
+            <div class="seccion-cabecera"><div><p class="etiqueta">Explorá la tienda</p><h2>Para cada mascota</h2></div></div>
+            <div class="categorias-grid">
+                <a class="categoria categoria-perros" href="#productos"><span>01</span><strong>Perros</strong><small>Alimentos y premios <b>↗</b></small></a>
+                <a class="categoria categoria-gatos" href="#productos"><span>02</span><strong>Gatos</strong><small>Alimentos y cuidados <b>↗</b></small></a>
+                <a class="categoria categoria-otros" href="#contacto"><span>03</span><strong>Otros</strong><small>Accesorios y más <b>↗</b></small></a>
+            </div>
+        </section>
+
+        <section class="contacto" id="contacto">
+            <div><p class="etiqueta">Estamos para ayudarte</p><h2>¿Buscás algo en particular?</h2></div>
+            <a class="boton boton-claro" href="mailto:contacto@arayaalimentos.com">Escribinos <span aria-hidden="true">↗</span></a>
+        </section>
+        <section class="ubicacion" id="ubicacion"><span>●</span><div><strong>Visitá Araya Alimentos</strong><p>Consultá horarios y disponibilidad en nuestro local.</p></div><a href="#contacto">Ver ubicación →</a></section>
+    </main>
+    <footer><img src="imagenes/Captura de pantalla 2026-07-07 185233.png" alt="Araya Alimentos"><p>Alimento y cariño para cada compañero.</p><small>© 2026 Araya Alimentos</small></footer>
 
 
 </body>
